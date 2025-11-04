@@ -1,0 +1,4 @@
+"consumables": currency, energy, rebirth currency
+"resources": health, ammunition
+
+
