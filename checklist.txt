@@ -1,4 +1,7 @@
 "consumables": currency, energy, rebirth currency
+currency used to buy upgrades and more
+energy used to do "actions" in between fights, for example train troops
+rebirth currency used to buy upgrades that last across the rest of your runs
 "resources": health, ammunition
 
 
